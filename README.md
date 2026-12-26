@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Docker Compose](https://github.com/docker/compose) – Official multi-container orchestrator.
 - [Awesome Compose Examples](https://github.com/docker/awesome-compose) – Official collection of real-world compose setups.
+- [Changeover](https://github.com/upWatchly/changeover) – Deploy Compose services behind Traefik and recover interrupted releases.
 - [Podman Compose](https://github.com/containers/podman-compose) – Compose for Podman environments.
 
 ## Development Tools
