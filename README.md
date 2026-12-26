@@ -90,6 +90,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Grafana](https://github.com/grafana/grafana) – Dashboards for container monitoring.
 - [Loki](https://github.com/grafana/loki) – Log aggregation for container workloads.
 - [Fluent Bit](https://github.com/fluent/fluent-bit) – Lightweight log processor for containers.
+- [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) – Forward Docker lifecycle events to Telegram with searchable container and host tags.
 
 ## Container Registries
 
